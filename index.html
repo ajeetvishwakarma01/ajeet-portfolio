@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajeet Vishwakarma | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080b16;
+  color: white;
+  font-family: 'DM Sans', sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #0d1220;
+  border-bottom: 1px solid #222b40;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #62e6ff;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+  background: radial-gradient(circle, #19234a, #080b16 65%);
+}
+
+.hero h1 {
+  font-family: 'Space Grotesk';
+  font-size: clamp(38px, 7vw, 65px);
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: #62e6ff;
+}
+
+.hero p {
+  color: #aab4ce;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.tag {
+  color: #62e6ff;
+  border: 1px solid #34476b;
+  padding: 9px 18px;
+  border-radius: 30px;
+  display: inline-block;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 13px 25px;
+  background: linear-gradient(90deg,#62e6ff,#987aff);
+  color: #080b16;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+section {
+  padding: 85px 8%;
+}
+
+.heading {
+  font-family: 'Space Grotesk';
+  font-size: 36px;
+  margin: 15px 0 30px;
+}
+
+.subtitle {
+  color: #62e6ff;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.card {
+  background: #121a2d;
+  border: 1px solid #26334e;
+  border-radius: 16px;
+  padding: 28px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #62e6ff;
+}
+
+.card p {
+  color: #aab4ce;
+  line-height: 1.8;
+  margin-top: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.card h3 {
+  color: #62e6ff;
+  font-size: 21px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #aab4ce;
+  border-top: 1px solid #26334e;
+}
+
+@media(max-width:600px) {
+  nav {
+    padding: 18px 5%;
+  }
+
+  nav a {
+    margin-left: 8px;
+    font-size: 12px;
+  }
+
+  section {
+    padding: 65px 6%;
+  }
+
+  .heading {
+    font-size: 29px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">AV.</div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#goals">Goals</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div>
+    <div class="tag">CLASS 9 STUDENT</div>
+
+    <h1>Hello, I'm<br>
+      <span>Ajeet Vishwakarma</span>
+    </h1>
+
+    <p>
+      I am a curious student from India.
+      I love Mathematics, Web Development
+      and Artificial Intelligence.
+      I am learning today to build a better tomorrow.
+    </p>
+
+    <a href="#about" class="btn">Explore My Profile ↗</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="subtitle">01 / ABOUT ME</div>
+  <h2 class="heading">Who Am I?</h2>
+
+  <div class="card">
+    <h3>My Introduction</h3>
+    <p>
+      My name is Ajeet Vishwakarma.
+      I am currently studying in Class 9.
+      Mathematics is my favourite subject.
+      I enjoy logical thinking and solving problems.
+      I am also interested in Web Development
+      and Artificial Intelligence.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="subtitle">02 / MY INTERESTS</div>
+  <h2 class="heading">What I Love Learning</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>∑ Mathematics</h3>
+      <p>Exploring numbers, logic and problem solving.</p>
+    </div>
+
+    <div class="card">
+      <h3>⌘ Web Development</h3>
+      <p>Learning to create modern and beautiful websites.</p>
+    </div>
+
+    <div class="card">
+      <h3>✦ Artificial Intelligence</h3>
+      <p>Exploring AI and its amazing possibilities.</p>
+    </div>
+  </div>
+</section>
+
+<section id="goals">
+  <div class="subtitle">03 / MY FUTURE</div>
+  <h2 class="heading">My Big Dream</h2>
+
+  <div class="card">
+    <h3>Future AI Developer 🚀</h3>
+    <p>
+      My dream is to become an AI Developer.
+      I want to learn programming, mathematics
+      and artificial intelligence to create
+      useful technology for the future.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Ajeet Vishwakarma</p>
+  <p>Made with ❤️ and curiosity.</p>
+</footer>
+
+</body>
+  </html>
+      
